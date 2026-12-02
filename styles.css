@@ -133,3 +133,5 @@ p{margin:0 0 1em}
 .page-hero::after{content:"";display:block;clear:both}
 .inline-art{width:100%;max-width:420px;height:auto;border-radius:16px;margin-bottom:24px;display:block}
 @media (max-width:900px){.hero-panel.strip{grid-template-columns:1fr}.page-art{float:none;width:100%;max-width:480px;margin:0 0 24px}}
+.tags.states{justify-content:center;gap:16px}
+.tags.states li{font-size:1.25rem;padding:18px 30px;background:var(--navy);color:#fff;border-color:var(--navy)}
